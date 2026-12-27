@@ -1,0 +1,18 @@
+Symbol Cross-Site Similarity Report
+==================================================
+
+Banawali ↔ Chanhujo-daro : 76.81%
+Banawali ↔ Harappa : 39.25%
+Banawali ↔ Kalibangan : 52.09%
+Banawali ↔ Lothal : 59.94%
+Banawali ↔ Mohenjodaro : 51.96%
+Chanhujo-daro ↔ Harappa : 53.77%
+Chanhujo-daro ↔ Kalibangan : 72.45%
+Chanhujo-daro ↔ Lothal : 66.24%
+Chanhujo-daro ↔ Mohenjodaro : 66.35%
+Harappa ↔ Kalibangan : 50.86%
+Harappa ↔ Lothal : 58.90%
+Harappa ↔ Mohenjodaro : 78.48%
+Kalibangan ↔ Lothal : 87.72%
+Kalibangan ↔ Mohenjodaro : 85.35%
+Lothal ↔ Mohenjodaro : 86.43%

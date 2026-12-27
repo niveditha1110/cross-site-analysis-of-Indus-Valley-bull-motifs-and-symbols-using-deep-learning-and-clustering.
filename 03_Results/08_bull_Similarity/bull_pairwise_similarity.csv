@@ -1,0 +1,16 @@
+Site 1,Site 2,Similarity (%)
+Banawali,Chanhujo-daro,82.89
+Banawali,Harappa,77.37
+Banawali,Kalibangan,89.02
+Banawali,Lothal,83.36
+Banawali,Mohenjodaro,78.73
+Chanhujo-daro,Harappa,95.52
+Chanhujo-daro,Kalibangan,96.37
+Chanhujo-daro,Lothal,94.87
+Chanhujo-daro,Mohenjodaro,96.48
+Harappa,Kalibangan,95.41
+Harappa,Lothal,96.04
+Harappa,Mohenjodaro,99.53
+Kalibangan,Lothal,96.75
+Kalibangan,Mohenjodaro,96.79
+Lothal,Mohenjodaro,96.65

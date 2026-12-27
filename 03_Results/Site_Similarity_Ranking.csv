@@ -1,0 +1,16 @@
+Rank,Site_1,Site_2,Bull_Similarity,Symbol_Similarity,Difference,Overall_Similarity
+1,Harappa,Mohenjodaro,0.997,0.944,0.052,0.97
+2,Chanhujo-daro,Mohenjodaro,0.934,0.885,0.049,0.91
+3,Chanhujo-daro,Harappa,0.909,0.91,0.001,0.91
+4,Lothal,Mohenjodaro,0.893,0.925,0.032,0.909
+5,Chanhujo-daro,Lothal,0.969,0.842,0.127,0.906
+6,Kalibangan,Lothal,0.959,0.826,0.133,0.892
+7,Chanhujo-daro,Kalibangan,0.978,0.794,0.184,0.886
+8,Kalibangan,Mohenjodaro,0.838,0.893,0.055,0.865
+9,Harappa,Lothal,0.855,0.857,0.002,0.856
+10,Harappa,Kalibangan,0.802,0.77,0.032,0.786
+11,Banawali,Chanhujo-daro,0.679,0.733,0.054,0.706
+12,Banawali,Kalibangan,0.807,0.602,0.205,0.704
+13,Banawali,Lothal,0.632,0.759,0.127,0.696
+14,Banawali,Mohenjodaro,0.381,0.808,0.427,0.594
+15,Banawali,Harappa,0.336,0.797,0.461,0.566
